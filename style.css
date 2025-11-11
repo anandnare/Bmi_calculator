@@ -1,0 +1,159 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --background-color: #f8f9fa;
+    --card-background: #ffffff;
+    --border-color: #dee2e6;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Calculator Container */
+.calculator-container {
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+/* Form Styling */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #343a40;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+/* Buttons */
+#calculate-btn, #reset-btn {
+    width: 49%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+#calculate-btn {
+    background-color: var(--primary-color);
+    color: white;
+    margin-right: 2%;
+}
+
+#reset-btn {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+#calculate-btn:hover {
+    background-color: #0056b3;
+}
+
+#reset-btn:hover {
+    background-color: #5a6268;
+}
+
+/* Result Display */
+.result-box {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    text-align: center;
+    background-color: #e9f5ff; /* Light blue background */
+}
+
+.result-box p {
+    font-size: 1.1em;
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+#bmi-value {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.5em;
+}
+
+#bmi-status {
+    font-weight: bold;
+    font-size: 1.3em;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Footer (Attribution) */
+.footer {
+    padding: 10px 20px;
+    text-align: center;
+    color: var(--secondary-color);
+    font-size: 0.9em;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.footer a {
+    color: #c13584; /* Instagram brand color */
+    text-decoration: none;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.instagram-icon {
+    margin-right: 5px;
+}
